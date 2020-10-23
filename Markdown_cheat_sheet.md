@@ -1,10 +1,10 @@
-# Markdown Style Guide for SnipDown Text Editor
+# Markdown Style Guide for GHEditor Text Editor
 
 This is intended as a quick reference and showcase. For more complete info, see [John Gruber's original spec](http://daringfireball.net/projects/markdown/) and the [Github-flavored Markdown info page](http://github.github.com/github-flavored-markdown/).
 Markup language is part of the structure of any SSG. It is a system to write documents making them somehow syntactically distinguishable from text. 
 
-This cheatsheet is specifically *SnipDown's* version of Github-flavored Markdown. 
-For SnipDown Editor, we use Showdown, which is a Markdown engine with a lot of interesting features.
+This cheatsheet is specifically *GHEditor's* version of Github-flavored Markdown. 
+For GHEditor Editor, we use Showdown, which is a Markdown engine with a lot of interesting features.
 
 This guide has been made to make it easier for everyone to use and if you never have written a single line in markdown markup, don't worry, it's easy to learn and even easier to use. You'll probably be surprised how handy it is once you get used to it. And you'll miss it whenever the tech you're using doesn't support markdown.
 
@@ -57,7 +57,7 @@ For H1 and H2, there is an underline-ish style
 
 Regular paragraphs are obtained by just writing text lines. If you hit enter between two lines, both lines will split into two paragraphs. To learn how line breaks work is to experiment and discover -- hit &lt;Enter&gt; once (i.e., insert one newline), then hit it twice (i.e., insert two newlines), see what happens. You'll soon learn to get what you want. In case you need an additional break (or some extra space between lines), you can simply use the HTML break tag `<br>`, leaving blank lines above and below it.
 
-(Technical note: *SnipDown* uses GFM line breaks, so there's no need to use MD's two-space line breaks.)
+(Technical note: *GHEditor* uses GFM line breaks, so there's no need to use MD's two-space line breaks.)
 
 Here are some things to try out:
 
@@ -259,7 +259,7 @@ Reference-style:
 
 ## Code and Syntax Highlighting
 
-Code blocks are part of the Markdown spec, but syntax highlighting isn't. However, SnipDown support syntax highlighting. To get the complete list, and how to write the language names, see the [highlight.js demo page](http://softwaremaniacs.org/media/soft/highlight/test.html).
+Code blocks are part of the Markdown spec, but syntax highlighting isn't. However, GHEditor support syntax highlighting. To get the complete list, and how to write the language names, see the [highlight.js demo page](http://softwaremaniacs.org/media/soft/highlight/test.html).
 
 ```no-highlight
 Inline `code` has `back-ticks around` it.
@@ -298,7 +298,7 @@ print s
 ```
 
 ```
-No language indicated, so no syntax highlighting in SnipDown (varies on Github). 
+No language indicated, so no syntax highlighting in GHEditor (varies on Github). 
 But let's throw in a <b>tag</b>.
 ```
 
@@ -306,7 +306,7 @@ But let's throw in a <b>tag</b>.
 
 ## Tables
 
-Tables aren't part of the core Markdown spec, but they are part of GFM and *SnipDown* supports them. They are an easy way of adding tables to your content
+Tables aren't part of the core Markdown spec, but they are part of GFM and *GHEditor* supports them. They are an easy way of adding tables to your content
 
 ```no-highlight
 Colons can be used to align columns.
@@ -343,7 +343,7 @@ Quote break.
 
 Quote break.
 
-> This is a very long line that will still be quoted properly when it wraps. Oh boy let's keep writing to make sure this is long enough to actually wrap for everyone. Oh, you can *put* **Snipdown** into a blockquote. 
+> This is a very long line that will still be quoted properly when it wraps. Oh boy let's keep writing to make sure this is long enough to actually wrap for everyone. Oh, you can *put* **GHEditor** into a blockquote. 
 
 <a name="html"/>
 
@@ -444,9 +444,9 @@ _Styled_
 <a name="classes"/>
 
 ## Classes, IDs, and attributes
-Defining CSS classes, and elements IDs and attributes with markdown is definitely something unusual (snipdown magic!).
+Defining CSS classes, and elements IDs and attributes with markdown is definitely something unusual (GHEditor magic!).
 
-Check how easy it is to do that with SnipDown:
+Check how easy it is to do that with GHEditor:
 
 ```
 Paragraph
